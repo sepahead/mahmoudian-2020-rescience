@@ -36,7 +36,7 @@ keywords: information theory, contextual amplification, python
 # Software Heritage.
 #   see https://guides.github.com/activities/citable-code/
 code:
-  - url: https://github.com/sepehrmn/mahmoudian-2020-rescience
+  - url: https://github.com/sepahead/mahmoudian-2020-rescience
   - doi:
   - swh: swh:1:dir:c707f7af830f2cf32cf42c9515cc95ffd5fc5e2c
 
